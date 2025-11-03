@@ -1,19 +1,18 @@
 ---
 title: 11ty Boilerplate
 ---
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{{ title }}</title>
+  <title>{{ title }} | My Every Day Carry</title>
   <link rel="stylesheet" href="/styles/screen.css">
 </head>
 <body>
   {% include 'nav' %}
-  {{ content }}
-  {% include 'list' %}
-  {% include 'tag' %}
+  <main class="container">
+    {{ content }}
+  </main>
 </body>
 </html>
