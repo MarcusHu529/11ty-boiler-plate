@@ -8,7 +8,7 @@ body {
 
 nav {
     margin: 40px auto 0 auto;
-    width: 250px;
+    width: 120px;
     border-radius: 50px;
     background: #212431;
 }
@@ -35,7 +35,8 @@ nav ul li a {
 
 h1 {
     font-size: 8em;
-    letter-spacing: -2px;
+    letter-spacing: -8px;
+    margin: auto;
 }
 
 h1 strong {
@@ -45,6 +46,42 @@ h1 strong {
     -webkit-text-fill-color: transparent;
 }
 
-img.about {
+img.all_pine {
     opacity: 0.5;
+    bottom: 0;
+}
+
+ul.nav {
+  list-style: disc;
+  list-style-position: inside;
+  margin: 0;
+  padding: 0;
+}
+
+ul.nav li {
+  margin-bottom: 10px;
+}
+
+ul.nav li a {
+  color: #00bfff;
+  text-decoration: none;
+}
+
+ul.nav li a:hover {
+  color: #ff6600;
+}
+
+.item-page h1 {
+    font-size: 80pt;
+    padding-bottom: 5px;
+}
+
+.item-image {
+    max-width: 350px;
+    max-height: 350px;
+    height: auto;
+    border-radius: 8px;
+    border: 1px solid #444;
+    margin-top: 20px;
+    background: #2a2a2a;
 }
